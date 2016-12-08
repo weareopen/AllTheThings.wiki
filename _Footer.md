@@ -1,1 +1,1 @@
-*Remember! This is a continual work-in-progress. Please ensure that this is our latest thinking before you cite: [questions@weareopen.coop](mailto:questions@weareopen.coop)*
+*Remember! This is a continual work-in-progress. You might want to ask us questions or run things by us before quoting or citing anything from here: [questions@weareopen.coop](mailto:questions@weareopen.coop)*
