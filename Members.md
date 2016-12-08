@@ -1,12 +1,16 @@
 In alphabetical order by surname:
 
-* Doug Belshaw
+* [Doug Belshaw](http://dougbelshaw.com)
+    * Company: [Dynamic Skillset](http://dynamicskillset.com)
     * Twitter: [@dajbelshaw](https://twitter.com/dajbelshaw)
-* John Bevan
+* [John Bevan](http://www.bevangelist.uk)
+    * Company: Go Fast Turn Left
     * Twitter: [@bevangelist](https://twitter.com/bevangelist)
-* Laura Hilliger
+* [Laura Hilliger](http://laurahilliger.com)
+    * Company: [Zythepsary](http://www.zythepsary.com)
     * Twitter: [@epilepticrabbit](https://twitter.com/epilepticrabbit)
-* Bryan Mathers
+* [Bryan Mathers](http://bryanmmathers.com)
+    * Company: [Visual Thinkery](http://visualthinkery.com)
     * Twitter: [@BryanMMathers](https://twitter.com/BryanMMathers)
 
 Email addresses are (firstname)@wearoepen.coop
