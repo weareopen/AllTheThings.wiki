@@ -1,4 +1,4 @@
-<img src="https://github.com/weareopen/AllTheThings/blob/master/assets/identity/weareopen%E2%80%93logo.png?raw=true" alt="We Are Open logo" width="300px">
+<img src="https://github.com/weareopen/AllTheThings/blob/master/assets/identity/weareopen%E2%80%93logo.png?raw=true" alt="We Are Open logo" width="400px">
 
 -----
 
