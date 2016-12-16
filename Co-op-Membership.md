@@ -11,9 +11,9 @@ Under construction ;)
 # What we look for in members 
 * Reliability
 * Commitment
-** Monday Meetings
-** Limited Company
-** A Year of Involvement
-** £1000 buy in
+     * Monday Meetings
+     * Limited Company
+     * A Year of Involvement
+     * £1000 buy in
 
 * Integrity (Emotional Maturity)
