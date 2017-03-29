@@ -13,4 +13,4 @@ In alphabetical order by surname:
     * Company: [Visual Thinkery](http://visualthinkery.com)
     * Twitter: [@BryanMMathers](https://twitter.com/BryanMMathers)
 
-Email addresses are (firstname)@wearoepen.coop
+Email addresses are (firstname)@weareopen.coop
