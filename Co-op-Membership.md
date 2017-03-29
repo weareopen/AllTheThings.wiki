@@ -12,7 +12,6 @@ Under construction ;)
 * Reliability
 * Commitment
      * Monday Meetings
-     * Limited Company
      * A Year of Involvement
      * £1000 buy in
 
