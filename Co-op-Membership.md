@@ -13,6 +13,6 @@ Under construction ;)
 * Commitment
      * Monday Meetings
      * A Year of Involvement
-     * £1000 buy in
+     * £100 buy in
 
 * Integrity (Emotional Maturity)
