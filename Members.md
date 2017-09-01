@@ -7,7 +7,7 @@ In alphabetical order by surname:
     * Company: Go Fast Turn Left
     * Twitter: [@bevangelist](https://twitter.com/bevangelist)
 * [Laura Hilliger](http://laurahilliger.com)
-    * Company: [Zythepsary](http://www.zythepsary.com)
+    * Site: [laurahilliger.com](http://www.laurahilliger.com)
     * Twitter: [@epilepticrabbit](https://twitter.com/epilepticrabbit)
 * [Bryan Mathers](http://bryanmmathers.com)
     * Company: [Visual Thinkery](http://visualthinkery.com)
