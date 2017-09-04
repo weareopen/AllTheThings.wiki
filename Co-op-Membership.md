@@ -20,3 +20,11 @@ We think the following list sums up the major benefits of joining the We Are Ope
 * **Combined Influence**: We don't want to toot our own horns, but we've learned how to get over our imposter syndrome and play the career game. We had some wins, people think we're smart, so for new members there's a potential for credibility. That feels weird to say, but it's true. Our collective CV's are all impressive and stuff.
 
 Additionally, we've talked about how freelancers feel. We know the ups and downs of client projects. It's always abundance or drought. One of the benefits of the co-op structure is it's a place where others understand the conceptual issues a freelancer has around job security and stability. We get it, sometimes it's tricky. The We Are Open Co-op also doesn't _guarantee_ work. But you'll find solidarity with us.
+
+#The process: Co-operators vs Members
+1. Someone reaches out to us.
+2. Current members meet and greet with potential new members
+3. The co-op tests working with potential new members
+4. We're thinking about doing something badge based. We want to focus on badges that demonstrate the knowledge/skills/behaviours we want to promote
+5. Co-operators go through the co-op if working with anyone from the co-op
+6. We're going to define this descriptively, not prescriptively.
