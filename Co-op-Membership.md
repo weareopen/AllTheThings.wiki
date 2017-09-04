@@ -25,6 +25,6 @@ Additionally, we've talked about how freelancers feel. We know the ups and downs
 1. Someone reaches out to us.
 2. Current members meet and greet with potential new members
 3. The co-op tests working with potential new members
-4. We're thinking about doing something badge based. We want to focus on badges that demonstrate the knowledge/skills/behaviours we want to promote
+4. [We're thinking of doing something badge based](https://github.com/weareopen/coop-badges). We want to focus on badges that demonstrate the knowledge/skills/behaviours we want to promote
 5. Co-operators go through the co-op if working with anyone from the co-op
 6. We're going to define this descriptively, not prescriptively.
