@@ -1,4 +1,4 @@
-# Our guiding principles where members being paid for co-op work is concerned are: 
+# Our guiding principles
 * In-person meetings take precedence over those that happen online
 * Expenses are always paid before day rates
 
