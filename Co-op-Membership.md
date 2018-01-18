@@ -5,7 +5,7 @@ We have talked a lot about the kinds of members we want to have and have establi
 # What we look for in members 
 * **Reliability**: In order to assess reliability, the We Are Open Co-op works together with potential members on projects. 
 
-* **Integrity (Emotional Maturity)**: We don't have a questionnaire for this. We work with people we know, which means that if you don't know any of us, you'll need to get to know us. How? Well, join our slack channel, read our stuff, write us, reach out. We are all over the web. Don't be afraid.
+* **Integrity (Emotional Maturity)**: We don't have a questionnaire for this. We work with people we know, which means that if you don't know any of us, you'll need to get to know us. How? Well, join our Slack channel, read our stuff, write us, reach out. We are all over the web. Don't be afraid.
 
 * **Commitment**: We want people who care about the co-op, and make time for it. Everyone has more or less time for things, [We understand](https://blog.weareopen.coop/a-collection-of-voices-1c13f94c5825). However, we have a few things we look at as a show of commitment:
      * Weekly Meetings: We meet for 30 minutes every week to talk about work we have on.
@@ -22,11 +22,13 @@ We think the following list sums up the major benefits of joining the We Are Ope
 
 Additionally, we've talked about how freelancers feel. We know the ups and downs of client projects. It's always abundance or drought. One of the benefits of the co-op structure is it's a place where others understand the conceptual issues a freelancer has around job security and stability. We get it, sometimes it's tricky. The We Are Open Co-op also doesn't _guarantee_ work. But you'll find solidarity with us.
 
-# The process: Co-operators vs Members
-1. Someone reaches out to us.
-2. Current members meet and greet with this person, a co-operator
-3. The co-op tests working with co-operator. 
-4. We discuss if the co-operator is a potential new member
-4. [We're thinking of doing something badge based](https://github.com/weareopen/coop-badges). We want to focus on badges that demonstrate the knowledge/skills/behaviours we want to promote
-5. Co-operators go through the co-op if working with anyone from the co-op
-6. We're going to define this descriptively, not prescriptively.
+# Co-operating with us
+1. You reach out to us (or we tap you on the shoulder).
+2. We invite you to join our Slack channel.
+3. We need to work together! Either you bring a project to us or the co-op invites you to get involved with an upcoming client project.
+4. You work with us on the project. If we feel like the cooperation has been a success, we issue you the Cooperator Badge!
+
+# Becoming a Member
+1. You've already earned the Cooperator badge.
+2. We invite you to one of our monthly Co-op days. You'll get to know the other members and be paid the co-op rate to work with us on co-op business. 
+3. You apply for membership.
