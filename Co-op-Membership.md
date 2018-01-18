@@ -11,7 +11,7 @@ We have talked a lot about the kinds of members we want to have and have establi
      * Weekly Meetings: We meet for 30 minutes every week to talk about work we have on.
      * Monthly half days: Paid half days specifically for co-op business.
      * A Year of Involvement
-     * £120 buy in. Our induction date is May 1st.
+     * £100 buy in. Our induction date is May 1st.
 
 # Benefits of Membership
 We think the following list sums up the major benefits of joining the We Are Open Co-op:
