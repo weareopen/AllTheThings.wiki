@@ -32,3 +32,19 @@ Additionally, we've talked about how freelancers feel. We know the ups and downs
 1. You've already earned the Cooperator badge.
 2. We invite you to two of our monthly Co-op days. You'll get to know the other members and be paid the co-op rate to work with us on co-op business. 
 3. You apply for membership.
+
+# Members are granted/get access to:
+
+1. .coop email address
+2. [Loomio](https://www.loomio.org/g/1JaId9S3/we-are-open-co-operative) for formal decision making
+3. [@WeAreOpenCoop](https://twitter.com/WeAreOpenCoop) shared twitter account (access via tweetdeck)
+4. Members' channel on [slack](weareopencoop.slack.com)
+5. Monday meetings @ 0900 [appear.in conf link](appear.in/weareopen) , [agenda/notes](http://pads.weareopen.coop:9001/p/monday-meetings)
+6. Invite to remote 1/2 day working session each month
+7. Invite to in-person meetup every 6 months
+8. Membership of WAO org on [github](https://github.com/weareopen)
+9. [Shared google calendar](https://calendar.google.com/calendar/embed?src=dynamicskillset.com_l15dtem612qucdflhcgds66p5k%40group.calendar.google.com&ctz=Europe%2FLondon)
+ 
+
+
+
