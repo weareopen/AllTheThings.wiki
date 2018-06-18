@@ -52,10 +52,12 @@ Our newest member blogged about why she wanted to [join We Are Open Co-op](https
 We are always looking to widen our network and are open to working with people or organisations as partners. 
 
 # What defines a partner?
-Well in our context, a partner might be:
-* **Connected**: You might be an individual, an organisation, another Co-op, who would like to connect with us because we share similar visions or aspirations. This may be for a particular project or just because you like us and we like you, where we partner to jointly raise awareness of something we believe in, to communicate a message or to show solidarity on an issue. 
+Well in our context, a partner might help us with the following:
+* **Connections**: You might be an individual, an organisation, another Co-op, who would like to connect with us because we share similar visions or aspirations. This may be for a particular project or just because you like us and we like you, where we partner to jointly raise awareness of something we believe in, to communicate a message or to show solidarity on an issue. 
 
-* **Collaborator**: We are sometimes approached to do work that we know would benefit from a range of skills or experience we don't have. In this case, we might partner with other individuals or organisations to deliver the work. We may also wish to collaborate with others for prospective work or on bids aligned to our purpose.
+* **Collaboration**: We are sometimes approached to do work that we know would benefit from skills or experience we don't have. In this case, we might partner with other individuals or organisations to deliver the work. 
+
+* **Discovery**: We are always interested in new and exciting projects and seeing where we can add value. We are open to connecting with others to discuss prospective work or to collaborate on bids aligned to our purpose.
 
 # What we look for in partners 
 * **Openness**: We don't need you to have exactly the same vision as us but we do need you to respect the concepts of openness and be willing to work with us in an open way. We like open mindededness and willingness to work in an open manner (eg sharing processes and work openly).   
