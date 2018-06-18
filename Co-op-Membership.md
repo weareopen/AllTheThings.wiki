@@ -1,4 +1,4 @@
-A co-op is made up of people. The We Are Open Co-op is made up of people who care about openness. Now, people coming together means that a certain group dynamic is established. Our current configuration is made up of [4 members](https://github.com/weareopen/AllTheThings/wiki/Members), all of whom co-founded this thing together. Our current group dynamic is supportive and chummy. We are direct, honest and transparent. 
+A co-op is made up of people. The We Are Open Co-op is made up of people who care about openness. Now, people coming together means that a certain group dynamic is established. Our current configuration is made up of [5 members](https://github.com/weareopen/AllTheThings/wiki/Members), 4 of whom co-founded this thing together. Our current group dynamic is supportive and chummy. We are direct, honest and transparent. 
 
 We have talked a lot about the kinds of members we want to have and have established this short list.
 
@@ -14,13 +14,15 @@ We have talked a lot about the kinds of members we want to have and have establi
      * £100 buy in and as an annual fee. Our induction date is May 1st.
 
 # Benefits of Membership
-We think the following list sums up the major benefits of joining the We Are Open Co-op:
+We think the following list sums up the major benefits of joining:
 
 * **Combined Ideas**: The founding members of the We Are Open Co-op have extensive backgrounds in a variety of fields.  We all see things differently. Sometimes we riff off each other and find that two ideas is better than one. It's led us to some amazing work.
 * **Combined Networks**: We have overlapping networks, not the same networks. Combined, we know people from every field and every industry. Except for someone who works in gummy bear manufacturing. We don't know anyone in that line of work. Do you?
 * **Combined Influence**: We don't want to toot our own horns, but we've learned how to get over our imposter syndrome and play the career game. We had some wins, people think we're smart, so for new members there's a potential for credibility. That feels weird to say, but it's true. Our collective CV's are all impressive and stuff.
 
 Additionally, we've talked about how freelancers feel. We know the ups and downs of client projects. It's always abundance or drought. One of the benefits of the co-op structure is it's a place where others understand the conceptual issues a freelancer has around job security and stability. We get it, sometimes it's tricky. The We Are Open Co-op also doesn't _guarantee_ work. But you'll find solidarity with us.
+
+Our newest member blogged about why she wanted to [join We Are Open Co-op](https://blog.weareopen.coop/why-i-wanted-to-join-a-co-op-c5135eb3305b).
 
 # Co-operating with us
 1. You reach out to us (or we tap you on the shoulder).
@@ -43,8 +45,34 @@ Additionally, we've talked about how freelancers feel. We know the ups and downs
 6. Invite to remote 1/2 day working session each month
 7. Invite to in-person meetup every 6 months
 8. Membership of WAO org on [github](https://github.com/weareopen)
-9. [Shared google calendar](https://calendar.google.com/calendar/embed?src=dynamicskillset.com_l15dtem612qucdflhcgds66p5k%40group.calendar.google.com&ctz=Europe%2FLondon)
- 
+9. Membership of WAO org on [Trello](https://trello.com/weareopencoop/home)
+10. [Shared google calendar](https://calendar.google.com/calendar/embed?src=dynamicskillset.com_l15dtem612qucdflhcgds66p5k%40group.calendar.google.com&ctz=Europe%2FLondon)
 
+# Interested in partnering with us instead?
+We are always looking to widen our network and are open to working with people or organisations as partners. 
+
+# What defines a partner?
+Well in our context, a partner might be:
+* **Connected**: You might be an individual, an organisation, another Co-op, who would like to connect with us because we share similar visions or aspirations. This may be for a particular project or just because you like us and we like you, where we partner to jointly raise awareness of something we believe in, to communicate a message or to show solidarity on an issue. 
+
+* **Collaborator**: We are sometimes approached to do work that we know would benefit from a range of skills or experience we don't have. In this case, we might partner with other individuals or organisations to deliver the work. We may also wish to collaborate with others for prospective work or on bids aligned to our purpose.
+
+# What we look for in partners 
+* **Openness**: We don't need you to have exactly the same vision as us but we do need you to respect the concepts of openness and be willing to work with us in an open way. We like open mindededness and willingness to work in an open manner (eg sharing processes and work openly).   
+
+* **Enhancement**: Can you help us to extend what we do or bring additional skills to a project you think we could both work on? We love new ideas, new challenges and to deliver the best work we can, so if you think a partnership would enable us to enhance a proposal or a piece of work, get in touch.
+
+* **Excellence**: We want to partner with people who care about delivering great outcomes. How will we know that? Well, we would want to get to know you and see some examples of projects you have worked on and ideally, the story behind how you approached the work and handled it successfully. 
+
+# Partnering with us
+1. You reach out to us (or we tap you on the shoulder).
+2. You tell us why you would like to partner with us and how you meet the criteria that we look for in partners: Openness; Enhancement; Excellence. 
+3. We discuss the project or reason why you would like to partner with us and share examples of previous work. If we feel like the partnership would be mutually beneficial, we agree some work we can do together and see how we get on.
+4. If the partnership is a success, we issue you the Collaborator Badge!
+
+# Becoming a Partner
+1. You've already earned the Collaborator badge.
+2. We invite you to one of our monthly Co-op days, where you'll get to know all the members of We Are Open Co-op.
+3. We co-create a Partnership Agreement relating to how we will work together, which all parties sign.
 
 
