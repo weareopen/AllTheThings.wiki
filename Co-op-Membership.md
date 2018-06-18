@@ -60,7 +60,7 @@ Well in our context, a partner might help us with the following:
 * **Discovery**: We are always interested in new and exciting projects and seeing where we can add value. We are open to connecting with others to discuss prospective work or to collaborate on bids aligned to our purpose.
 
 # What we look for in partners 
-* **Openness**: We don't need you to have exactly the same vision as us but we do need you to respect the concepts of openness and be willing to work with us in an open way. We like open mindededness and willingness to work in an open manner (eg sharing processes and work openly).   
+* **Openness**: We don't need you to have exactly the same vision as us but we do need you to respect the concepts of openness and be willing to work with us in an open way. We like open mindededness and working in an open manner (eg sharing processes and work openly).   
 
 * **Enhancement**: Can you help us to extend what we do or bring additional skills to a project you think we could both work on? We love new ideas, new challenges and to deliver the best work we can, so if you think a partnership would enable us to enhance a proposal or a piece of work, get in touch.
 
