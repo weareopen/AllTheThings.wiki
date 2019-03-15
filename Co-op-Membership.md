@@ -41,7 +41,7 @@ Our newest member blogged about why she wanted to [join We Are Open Co-op](https
 2. [Loomio](https://www.loomio.org/g/1JaId9S3/we-are-open-co-operative) for formal decision making
 3. [@WeAreOpenCoop](https://twitter.com/WeAreOpenCoop) shared twitter account (access via tweetdeck)
 4. Members' channel on [slack](weareopencoop.slack.com)
-5. Monday meetings @ 0900 [appear.in conf link](appear.in/weareopen) , [agenda/notes](http://pads.weareopen.coop:9001/p/monday-meetings)
+5. Weekly meetings [appear.in conf link](appear.in/weareopen) , [agenda/notes](http://pads.weareopen.coop:9001/p/weekly-meetings)
 6. Invite to remote 1/2 day working session each month
 7. Invite to in-person meetup every 6 months
 8. Membership of WAO org on [github](https://github.com/weareopen)
