@@ -1,9 +1,12 @@
-__TOC__
+##### Table of Contents  
+[What we look for in members](#EQ)  
+[Benefits](#benefits)  
+
 A co-op is made up of people. The We Are Open Co-op is made up of people who care about openness. Now, people coming together means that a certain group dynamic is established. Our current configuration is made up of [5 members](https://github.com/weareopen/AllTheThings/wiki/Members), 4 of whom co-founded this thing together. Our current group dynamic is supportive and chummy. We are direct, honest and transparent. 
 
 We have talked a lot about the kinds of members we want to have and have established this short list.
 
-# What we look for in members 
+<a name="EQ"/># What we look for in members </a>
 * **Reliability**: In order to assess reliability, the We Are Open Co-op works together with potential members on projects. 
 
 * **Integrity (Emotional Maturity)**: We don't have a questionnaire for this. We work with people we know, which means that if you don't know any of us, you'll need to get to know us. How? Well, join our Slack channel, read our stuff, write us, reach out. We are all over the web. Don't be afraid.
@@ -14,7 +17,7 @@ We have talked a lot about the kinds of members we want to have and have establi
      * A Year of Involvement
      * £100 buy in and as an annual fee. Our induction date is May 1st.
 
-# Benefits of Membership
+<a name="benefits"/># Benefits of Membership</a>
 We think the following list sums up the major benefits of joining:
 
 * **Combined Ideas**: The founding members of the We Are Open Co-op have extensive backgrounds in a variety of fields.  We all see things differently. Sometimes we riff off each other and find that two ideas is better than one. It's led us to some amazing work.
