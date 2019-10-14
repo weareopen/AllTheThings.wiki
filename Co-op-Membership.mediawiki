@@ -1,4 +1,4 @@
-[TOC]
+__TOC__
 A co-op is made up of people. The We Are Open Co-op is made up of people who care about openness. Now, people coming together means that a certain group dynamic is established. Our current configuration is made up of [5 members](https://github.com/weareopen/AllTheThings/wiki/Members), 4 of whom co-founded this thing together. Our current group dynamic is supportive and chummy. We are direct, honest and transparent. 
 
 We have talked a lot about the kinds of members we want to have and have established this short list.
