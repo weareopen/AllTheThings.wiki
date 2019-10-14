@@ -1,3 +1,4 @@
+[TOC]
 A co-op is made up of people. The We Are Open Co-op is made up of people who care about openness. Now, people coming together means that a certain group dynamic is established. Our current configuration is made up of [5 members](https://github.com/weareopen/AllTheThings/wiki/Members), 4 of whom co-founded this thing together. Our current group dynamic is supportive and chummy. We are direct, honest and transparent. 
 
 We have talked a lot about the kinds of members we want to have and have established this short list.
@@ -24,18 +25,18 @@ Additionally, we've talked about how freelancers feel. We know the ups and downs
 
 Our newest member blogged about why she wanted to [join We Are Open Co-op](https://blog.weareopen.coop/why-i-wanted-to-join-a-co-op-c5135eb3305b).
 
-## Co-operating with us
+# Co-operating with us
 1. You reach out to us (or we tap you on the shoulder).
 2. We invite you to join our Slack channel.
 3. We need to work together! Either you bring a project to us or the co-op invites you to get involved with an upcoming client project.
 4. You work with us on the project. If we feel like the cooperation has been a success, we issue you the Cooperator Badge!
 
-## Becoming a Member
+# Becoming a Member
 1. You've already earned the Cooperator badge.
 2. We invite you to two of our monthly Co-op days. You'll get to know the other members and be paid the co-op rate to work with us on co-op business. 
 3. You apply for membership.
 
-## Members are granted/get access to:
+# Members are granted/get access to:
 
 1. .coop email address
 2. [@WeAreOpenCoop](https://twitter.com/WeAreOpenCoop) shared twitter account (access via tweetdeck)
@@ -47,7 +48,7 @@ Our newest member blogged about why she wanted to [join We Are Open Co-op](https
 8. Membership of WAO org on [Trello](https://trello.com/weareopencoop/home)
 9. [Shared google calendar](https://calendar.google.com/calendar/embed?src=dynamicskillset.com_l15dtem612qucdflhcgds66p5k%40group.calendar.google.com&ctz=Europe%2FLondon)
 
-## Dormant Membership
+# Dormant Membership
 * A dormant member is not expected to come to the weekly meetings (active members are)
 * They won't be asked to work on projects until they decide they want to (we're not going to hassle you)
 * They have to continue to pay yearly membership dues (no dues, no membership)
