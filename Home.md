@@ -1,4 +1,4 @@
-<img src="https://weareopen.coop/assets/images/logo.png" alt="We Are Open logo" width="400px">
+<img src="https://weareopen.coop/assets/images/wao-logo.png" alt="We Are Open logo" width="400px">
 
 -----
 
