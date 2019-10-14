@@ -1,6 +1,6 @@
-<img src="https://weareopen.coop/assets/images/wao-logo.png" alt="We Are Open logo" width="400px">
+<img src="https://weareopen.coop/assets/images/wao-logo.png" alt="We Are Open logo" width="250px" style="float:right;"> 
 
------
+***
 
 **Hello!** This wiki exists to document all the things going on inside our co-op that need recording. You'll find evolving resources, accessible via the menu to the right-hand side.
 
