@@ -38,15 +38,24 @@ Our newest member blogged about why she wanted to [join We Are Open Co-op](https
 # Members are granted/get access to:
 
 1. .coop email address
-2. [Loomio](https://www.loomio.org/g/1JaId9S3/we-are-open-co-operative) for formal decision making
-3. [@WeAreOpenCoop](https://twitter.com/WeAreOpenCoop) shared twitter account (access via tweetdeck)
-4. Members' channel on [slack](weareopencoop.slack.com)
-5. Weekly meetings [appear.in conf link](appear.in/weareopen) , [agenda/notes](http://pads.weareopen.coop:9001/p/weekly-meetings)
-6. Invite to remote 1/2 day working session each month
-7. Invite to in-person meetup every 6 months
-8. Membership of WAO org on [github](https://github.com/weareopen)
-9. Membership of WAO org on [Trello](https://trello.com/weareopencoop/home)
-10. [Shared google calendar](https://calendar.google.com/calendar/embed?src=dynamicskillset.com_l15dtem612qucdflhcgds66p5k%40group.calendar.google.com&ctz=Europe%2FLondon)
+2. [@WeAreOpenCoop](https://twitter.com/WeAreOpenCoop) shared twitter account (access via tweetdeck)
+3. Members' channel on [slack](weareopencoop.slack.com)
+4. Weekly meetings [appear.in conf link](appear.in/weareopen) , [agenda/notes](http://pads.weareopen.coop:9001/p/weekly-meetings)
+5. Invite to remote 1/2 day working session each month
+6. Invite to in-person meetup every 6 months
+7. Membership of WAO org on [github](https://github.com/weareopen)
+8. Membership of WAO org on [Trello](https://trello.com/weareopencoop/home)
+9. [Shared google calendar](https://calendar.google.com/calendar/embed?src=dynamicskillset.com_l15dtem612qucdflhcgds66p5k%40group.calendar.google.com&ctz=Europe%2FLondon)
+
+# Dormant Membership
+* A dormant member is not expected to come to the weekly meetings (active members are)
+* They won't be asked to work on projects until they decide they want to (we're not going to hassle you)
+* They have to continue to pay yearly membership dues (no dues, no membership)
+* Dormant members can stay informed by reading slack or coming to any meetings they want (we're not taking away your access!)
+* They are welcome to join co-op days, and regardless of their dormancy, the Pot will take care of their IRL Co-op Day expenses.
+* Dormant members have a voice. They have access, and ALL members have the co-op's ear. If a dormant member sees something and wants to comment on it, the co-op will take their comments into consideration.)
+* While members absolutely have a voice, they may not have a vote. If a member is dormant, the Co-op is not required to _solicit_ a vote. The member can show up to a vote, but we make decisions about the business in our weekly meeting. If a dormant member isn't participating, they might not know we're voting on a thing.
+* A member may be dormant for up to a year. After that time, the Co-op reserves the right to "retire" the member (though we didn't talk about how that works exactly!) - I think it would trigger a conversation about the value being in the co-op is bringing them (and the value of their being in the co-op to the co-op…)
 
 # Interested in partnering with us instead?
 We are always looking to widen our network and are open to working with people or organisations as partners. 
