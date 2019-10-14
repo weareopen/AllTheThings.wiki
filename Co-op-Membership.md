@@ -1,15 +1,7 @@
-##### Table of Contents  
-[What we look for in members](#EQ)  
-[Benefits](#benefits)  
-[Cooperating](#cooperating)  
-[Becoming a member](#becoming) 
-[Member access](#access)  
-
-
 A co-op is made up of people. The We Are Open Co-op is made up of people who care about openness. Now, people coming together means that a certain group dynamic is established. Our current configuration is made up of [5 members](https://github.com/weareopen/AllTheThings/wiki/Members), 4 of whom co-founded this thing together. Our current group dynamic is supportive and chummy. We are direct, honest and transparent. 
 
 We have talked a lot about the kinds of members we want to have and have established this short list.
-<a name="EQ"/>
+
 # What we look for in members
 * **Reliability**: In order to assess reliability, the We Are Open Co-op works together with potential members on projects. 
 
@@ -20,7 +12,7 @@ We have talked a lot about the kinds of members we want to have and have establi
      * Monthly half days: Paid half days specifically for co-op business.
      * A Year of Involvement
      * £100 buy in and as an annual fee. Our induction date is May 1st.
-<a name="benefits"/>
+
 # Benefits of Membership
 We think the following list sums up the major benefits of joining:
 
@@ -31,18 +23,18 @@ We think the following list sums up the major benefits of joining:
 Additionally, we've talked about how freelancers feel. We know the ups and downs of client projects. It's always abundance or drought. One of the benefits of the co-op structure is it's a place where others understand the conceptual issues a freelancer has around job security and stability. We get it, sometimes it's tricky. The We Are Open Co-op also doesn't _guarantee_ work. But you'll find solidarity with us.
 
 Our newest member blogged about why she wanted to [join We Are Open Co-op](https://blog.weareopen.coop/why-i-wanted-to-join-a-co-op-c5135eb3305b).
-<a name="cooperating"/>
+
 # Co-operating with us
 1. You reach out to us (or we tap you on the shoulder).
 2. We invite you to join our Slack channel.
 3. We need to work together! Either you bring a project to us or the co-op invites you to get involved with an upcoming client project.
 4. You work with us on the project. If we feel like the cooperation has been a success, we issue you the Cooperator Badge!
-<a name="becoming"/>
+
 # Becoming a Member
 1. You've already earned the Cooperator badge.
 2. We invite you to two of our monthly Co-op days. You'll get to know the other members and be paid the co-op rate to work with us on co-op business. 
 3. You apply for membership.
-<a name="access"/>
+
 # Members are granted/get access to:
 
 1. .coop email address
