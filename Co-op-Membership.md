@@ -8,7 +8,7 @@ We have talked a lot about the kinds of members we want to have and have establi
 * **Integrity (Emotional Maturity)**: We don't have a questionnaire for this. We work with people we know, which means that if you don't know any of us, you'll need to get to know us. How? Well, join our Slack channel, read our stuff, write us, reach out. We are all over the web. Don't be afraid.
 
 * **Commitment**: We want people who care about the co-op, and make time for it. Everyone has more or less time for things, [We understand](https://blog.weareopen.coop/a-collection-of-voices-1c13f94c5825). However, we have a few things we look at as a show of commitment:
-     * Weekly Meetings: We meet for 30 minutes every week to talk about work we have on.
+     * Weekly Meetings: We meet for an hour every week to talk about work we have on.
      * Monthly half days: Paid half days specifically for co-op business.
      * A Year of Involvement
      * £100 buy in and as an annual fee. Our induction date is May 1st.
