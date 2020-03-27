@@ -27,3 +27,10 @@ This statement is made pursuant to section 54 of the Modern Slavery Act 2015.
 
 In line with our co-operative values, We Are Open Co-op is committed to ensuring there is no modern slavery or human trafficking within any part of its business or supply chain.
 
+# Duty of Care
+In line with our statements on equality, diversity, and emotional intelligence, We Are Open Co-op strives to ensure psychological safety amongst our members. In our relationships amongst each other, as well as relationships with customers, clients, peers, and colleagues, we aim to build trust and safety. We reflect and discuss the five elements of psychological safety ([SCARF described here](https://teamwork.guide/scarf/)) in relation to our teams and projects. 
+> • Status: A sense of importance and belonging.
+> • Certainty: Clarity. An ability to predict what will happen.
+> • Autonomy: Agency. A sense of freedom and control. Being treated like an adult.
+> • Relationships: Connecting on a personal level. Feeling like we know each other.
+> • Fairness: The rules are fairly applied. Things are fair and above-board. 
