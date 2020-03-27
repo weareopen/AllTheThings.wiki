@@ -30,18 +30,18 @@ In line with our co-operative values, We Are Open Co-op is committed to ensuring
 # Duty of Care
 In line with our statements on equality, diversity, and emotional intelligence, We Are Open Co-op strives to ensure psychological safety amongst our members. In our relationships amongst each other, as well as relationships with customers, clients, peers, and colleagues, we aim to build trust and safety. We reflect and discuss the five elements of psychological safety ([SCARF described here](https://teamwork.guide/scarf/)) in relation to our teams and projects. 
 
-> * Status: A sense of importance and belonging.
-> * Certainty: Clarity. An ability to predict what will happen.
-> * Autonomy: Agency. A sense of freedom and control. Being treated like an adult.
-> * Relationships: Connecting on a personal level. Feeling like we know each other.
-> * Fairness: The rules are fairly applied. Things are fair and above-board. 
+> * **Status**: A sense of importance and belonging.
+> * **Certainty**: Clarity. An ability to predict what will happen.
+> * **Autonomy**: Agency. A sense of freedom and control. Being treated like an adult.
+> * **Relationships**: Connecting on a personal level. Feeling like we know each other.
+> * **Fairness**: The rules are fairly applied. Things are fair and above-board. 
 
 Some specific things we do that help us keep our SCARF on:
 
-* Status: Per member status check-ins in all weekly meetings and open conversations to balance power dynamics and clear distinction of leadership and accountability based on project requirements.
-* Certainty: We keep documentation of our practices and policies, set up common structures for project management, and are constantly working towards clearer organization.
-* Autonomy: We actively encourage members to take leadership and initiative. 
-* Relationships: We use co-op days, one to one meetings and in-person events to ensure solidarity amongst our members. We encourage all members to get to know each other.
-* As a co-op, we have a 100% flat hierarchy and consensus based decision making. One member, one vote.
+* **Status**: Per member status check-ins in all weekly meetings and open conversations to balance power dynamics and clear distinction of leadership and accountability based on project requirements.
+* **Certainty**: We keep documentation of our practices and policies, set up common structures for project management, and are constantly working towards clearer organization.
+* **Autonomy**: We actively encourage members to take leadership and initiative. 
+* **Relationships**: We use co-op days, one to one meetings and in-person events to ensure solidarity amongst our members. We encourage all members to get to know each other.
+* **Fairness**: As a co-op, we have a 100% flat hierarchy and consensus based decision making. One member, one vote.
 
 We believe that all members have a right to psychological safety and aim to create an atmosphere wherein that safety is acknowledged and expressed. 
