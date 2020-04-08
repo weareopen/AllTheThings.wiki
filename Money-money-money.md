@@ -20,6 +20,6 @@ We build in a 25% co-op pot to what we charge clients. This will be shared out i
 Sometimes we have stuff to do that isn't attached to client projects. For example, redesigning the We Are Open Co-op's website or a member attending a networking event. We believe that work should be paid, so this is how to request budget from the Co-op pot:
 
 1) If the work is NOT an event, be sure the scope of work is broken into [GitHub issues and filed in AllTheThings](https://github.com/weareopen/AllTheThings/issues).
-2) Create a thread in [Loomio](https://www.loomio.org/g/1JaId9S3/we-are-open-co-operative). Include the GitHub issues you will be working on and your expected outcome (e.g. "create a prototype that members can browse"). Include the amount of time you expect to take.
-3) A discussion takes place in Loomio. If it's not a heated debate, the member attaches a proposal.
-4) Members Agree, Disagree, Abstain or Block. In case of a block, members are expected to explain themselves :)
+2) Create a work package in [Monday](https://weareopencoop.monday.com/boards/449905904). Include an estimate of what you will be working on and your expected outcome (e.g. "create a prototype that members can browse"). 
+3) A discussion takes place in Slack. If it's not a heated debate, the member uses a poll in the decision channel and members vote.
+4) Members Agree or Disagree. Majority rules :)
