@@ -40,7 +40,7 @@ Our newest member blogged about why she wanted to [join We Are Open Co-op](https
 1. .coop email address
 2. [@WeAreOpenCoop](https://twitter.com/WeAreOpenCoop) shared twitter account (access via tweetdeck)
 3. Members' channel on [slack](weareopencoop.slack.com)
-4. Weekly meetings [appear.in conf link](appear.in/weareopen) , [agenda/notes](http://pads.weareopen.coop:9001/p/weekly-meetings)
+4. Weekly meetings, [agenda/notes](https://docs.google.com/document/d/1MNokGZaoM-cxA4JnlFEVQdSppDQNf1fy9V7I9ogTTK4/edit#)
 5. Invite to remote 1/2 day working session each month
 6. Invite to in-person meetup every 6 months
 7. Membership of WAO org on [github](https://github.com/weareopen)
