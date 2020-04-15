@@ -44,9 +44,8 @@ Our newest member blogged about why she wanted to [join We Are Open Co-op](https
 5. Invite to remote 1/2 day working session each month
 6. Invite to in-person meetup every 6 months
 7. Membership of WAO org on [github](https://github.com/weareopen)
-8. Membership of WAO org on [Trello](https://trello.com/weareopencoop/home)
-9. [Shared google calendar](https://calendar.google.com/calendar/embed?src=dynamicskillset.com_l15dtem612qucdflhcgds66p5k%40group.calendar.google.com&ctz=Europe%2FLondon)
-10. [We are open community projects portal](https://opencollective.com/weareopen) on Open Collective
+8. Membership of WAO org on [Monday](https://weareopencoop.monday.com/)
+9. [We are open community projects portal](https://opencollective.com/weareopen) on Open Collective
 
 # Dormant Membership
 * A dormant member is **not expected** to come to the weekly meetings (active members are)
