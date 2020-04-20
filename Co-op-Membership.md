@@ -32,7 +32,7 @@ Our newest member blogged about why she wanted to [join We Are Open Co-op](https
 
 # Becoming a Member
 1. You've already earned the Cooperator badge.
-2. We invite you to two of our monthly Co-op days. You'll get to know the other members and be paid the co-op rate to work with us on co-op business. 
+2. We invite you to one of our monthly Co-op days. You'll get to know the other members and be paid the co-op rate to work with us on co-op business. 
 3. You apply for membership.
 
 # Members are granted/get access to:
