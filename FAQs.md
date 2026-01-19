@@ -22,7 +22,7 @@ Eat, drink and co-operate.
 
 ## Are you all yogurt-knitting vegans?
 
-[Not all of us](https://blog.weareopen.coop/do-only-yogurt-knitting-vegans-start-co-operatives-e03f62b26c3f), but then we also welcome both non-dairy and beginning arts-and-crafters too.
+[Not all of us](https://web.archive.org/web/20250825031822/https://blog.weareopen.coop/do-only-yogurt-knitting-vegans-start-co-operatives), but then we also welcome both non-dairy and beginning arts-and-crafters too.
 
 ## What is WAO’s favourite food?
 
@@ -66,7 +66,7 @@ Why not?
 
 ## Do you have a podcast?
 
-We refer to it internally as an “RSS-powered listening experience”, but [yes.](https://learnwith.weareopen.coop/products/podcast/)
+We refer to it internally as an “RSS-powered listening experience”, but [yes.](https://archive.org/search?query=%22Tao+of+WAO%22)
 
 ## Is this whole section a comment on FAQs in general as being a needless construct which provides a sticking plaster for poor content design and information architecture?
 
