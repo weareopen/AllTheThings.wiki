@@ -42,8 +42,8 @@ Voluntary and open membership is a priority of We Are Open Co-op and routes to f
 
 This Code of Conduct is adapted from the [Contributor Covenant](https://www.contributor-covenant.org/), version 2.1, available at [https://www.contributor-covenant.org/version/2/1/code_of_conduct/](https://www.contributor-covenant.org/version/2/1/code_of_conduct/).
 
-|     |     |
-| --- | --- |
+# Data Protection policy
+
 | “Data Protection Legislation” | means the UK General Data Protection Regulation (UK GDPR), the Data Protection Act 2018, the Privacy and Electronic Communications Regulations (EC Directive) Regulations 2003 (SI 2426/2003 as amended), and all applicable laws and regulations, including any replacement UK or EU data protection legislation relating to the processing of personal data, including, where applicable, the guidance and codes of practice issued by the Information Commissioner’s Office (ICO). |
 
 The Data Protection Legislation ("the Legislation") is concerned with the protection of human rights in relation to personal data. The aim of the Legislation is to ensure that personal data is used fairly and lawfully and that, where necessary, the privacy of individuals is respected. As part of regular business activities, We Are Open Co-op ("WAO") will collect, store, and process personal data about our members, clients, suppliers, and other third parties, and we recognise that the correct and lawful treatment of this data will maintain confidence in WAO. This policy sets out the basis on which we will process any personal data we collect from data subjects or that is provided to us by data subjects or other sources.
@@ -52,11 +52,11 @@ The Data Protection Officer ("DPO") is responsible for ensuring compliance with 
 
 Any questions about the operation of this policy or any concerns that the policy has not been followed should be referred in the first instance to the DPO.
 
-## What is personal data?
+**What is personal data?**
 
 Personal data is defined as data relating to a living individual who is or can be identified either from the data or from the data in conjunction with other information that is in, or is likely to come into, the possession of the data controller.
 
-## Processing personal data
+**Processing personal data**
 
 All personal data should be processed in accordance with the Legislation and this policy. Any breach of this policy may result in disciplinary action such as continued membership of WAO.
 
@@ -72,7 +72,7 @@ The Secretary and members who process data on behalf of WAO should assume that w
 -   If it is necessary to fulfil a contractual obligation or as part of the employer/employee relationship; for example, processing the payroll.
 -   If neither of these conditions is satisfied, individuals should contact the Data Protection Officer before processing personal data.
 
-## Compliance with the Legislation
+**Compliance with the Legislation**
 
 The Secretary and members who process data on WAO’s behalf have a responsibility for processing personal data in accordance with the Legislation. Anyone who has responsibility for processing personal data must ensure that they comply with the data protection principles in the Legislation. These state that personal data must:
 
@@ -85,7 +85,7 @@ The Secretary and members who process data on WAO’s behalf have a responsibili
 -   Be protected by appropriate technical or organisational measures against unauthorised access, processing, or accidental loss or destruction.
 -   Not be transferred outside the UK unless there are adequate safeguards in place to protect the rights of the data subjects.
 
-## Monitoring the use of personal data
+**Monitoring the use of personal data**
 
 WAO is committed to ensuring that this data protection policy is put into practice and that appropriate working practices are being followed. To this end, the following steps will be taken:
 
@@ -94,7 +94,7 @@ WAO is committed to ensuring that this data protection policy is put into practi
 -   The Secretary and members must evaluate whether the personal data they hold is being processed in accordance with this policy. Particular regard should be had to ensure inaccurate, excessive, or out-of-date data is disposed of in accordance with this policy.
 -   An annual report on the level of compliance with or variance from good data protection practices will be produced by the Secretary. Data breaches will be recorded and investigated to see what improvements can be made to prevent recurrences.
 
-## Handling personal data and data security
+**Handling personal data and data security**
 
 We will take appropriate technical and organisational steps to guard against unauthorised or unlawful processing.  Records will be stored on on the services mentioned below. Access to these records will be restricted to account holders with passwords only. Paper-based records relating to members, clients or suppliers will be kept secure in a locked cabinet. Access to these will be restricted to the Secretary. The privacy policies of each of the cloud-based applications used by WAO can be found as follows:
 
@@ -113,7 +113,7 @@ Where personal data needs to be deleted or destroyed, adequate measures will be 
 
 All data will be stored in a secure location and precautions will be taken to avoid data being accidentally disclosed. Any agent employed to process data on our behalf will be bound to comply with this data protection policy by a written contract. Personal data stored on a laptop should be password protected.
 
-## The rights of individuals
+**The rights of individuals**
 
 The Legislation gives individuals certain rights to know what data is held about them and what it is used for. In principle, everyone has the right to see copies of all personal data held about them. There is also a right to have any inaccuracies in data corrected or erased. Data subjects also have the right to prevent the processing of their data for direct marketing purposes.
 
@@ -129,18 +129,19 @@ c) those people and organisations to whom the data may be disclosed, 
 
 d) be provided with a copy of the information in an intelligible form.Sensitive data
 
-## Sensitive Data
+**Sensitive Data**
 
 No sensitive data will be requested, gathered, or stored by WAO unless explicitly necessary and consented to by the data subject.
 
-## Changes to this policy
+**Changes to this policy**
 
 We reserve the right to change this policy at any time. Where appropriate, we will notify data subjects of those changes by mail or email.
+
 # Fairness Policies
 
 We Are Open is a worker-owned co-operative that is registered in the UK (company number - 10150608).
 
-## Equality and Diversity
+**Equality and Diversity**
 
 This statement is made pursuant to The Equality Act 2010.
 
@@ -156,7 +157,7 @@ In line with our co-operative values, We Are Open Co-op is committed to being an
 - Race
 - Religion or belief
 
-## Living Wage
+**Living Wage**
 
 This statement is made pursuant to the Living Wage. The Living Wage is an hourly rate set independently and updated annually and is calculated according to the basic cost of living in the UK.
 
@@ -166,13 +167,13 @@ In line with our co-operative values, We Are Open Co-op is committed to paying a
 - We ensure that all casual workers engaged directly by us are paid at least the Living Wage.
 - We have set up our procurement procedures to engage with contractors, potential contractors, and services to encourage them, as far as possible, to also pay the Living Wage to people working for them.
 
-## Modern Slavery
+**Modern Slavery**
 
 This statement is made pursuant to section 54 of the Modern Slavery Act 2015.
 
 In line with our co-operative values, We Are Open Co-op is committed to ensuring there is no modern slavery or human trafficking within any part of its business or supply chain.
 
-## Duty of Care
+**Duty of Care**
 
 In line with our statements on equality, diversity, and emotional intelligence, We Are Open Co-op strives to ensure psychological safety amongst our members. In our relationships amongst each other, as well as relationships with customers, clients, peers, and colleagues, we aim to build trust and safety. We reflect and discuss the five elements of psychological safety (SCARF described below) in relation to our teams and projects.
 
@@ -192,7 +193,7 @@ Some specific things we do that help us keep our SCARF on:
 
 We believe that all members have a right to psychological safety and aim to create an atmosphere wherein that safety is acknowledged and expressed.
 
-## Empowering Communication
+**Empowering Communication**
 
 As the co-op grows and members move in and out of it as their other commitments allow, collaboration and coordination can become difficult. While wanting to contribute and be involved, there is the potential for standing on toes, not understanding the context for work that is happening, or wasted effort as work is duplicated due to lack of coordination. This can lead to tension, misunderstandings, and people feeling bad.
 
@@ -205,15 +206,17 @@ To avoid this, we aim to:
 - If someone upsets us, we will think about how to create a **non-combative, positive solution**. We might want to sense check our feelings with a colleague to help understand the root of the problem and ask them to help us identify a solution.
 - Remember that we don't owe individual members a certain income but that we all work for the good of the collective and try to help each other.
 
-## Introduction and overview
+# Privacy policy
+
+**Introduction and overview**
 
 We have studied the Information Commissioner’s Office (ICO) guidelines concerning compliance with the UK's General Data Protection Regulation (UK GDPR) rules. This document explains how We Are Open Co-op (WAO) complies with this legislation, using the guidance found on the [ICO's website](https://ico.org.uk/for-organisations/guide-to-data-protection/guide-to-the-general-data-protection-regulation-gdpr/).
 
-## Awareness
+**Awareness**
 
 The Company Secretary and all members of WAO are aware that GDPR came into effect on 25th May 2018. They have read and adhere to our data protection and privacy policies.
 
-## Data we hold
+**Data we hold**
 
 We hold the following data, which can be accessed by relevant members of WAO:
 
@@ -232,7 +235,7 @@ The Company Secretary and Weaver Financial Ltd. (our accountants) have access to
 
 We do not share this information with anyone outside of We Are Open Co-op and our UK-based accountants, [Weaver Financial Ltd](http://weaveraccountants.com/).
 
-## Communicating private information
+**Communicating private information**
 
 We have taken the following steps:
 
@@ -240,44 +243,44 @@ We have taken the following steps:
 2.  Updated [learnwith.weareopen.coop](https://learnwith.weareopen.coop/) to ensure our email-based communication is GDPR compliant.
 3.  Ensured the Company secretary and members are up to date with latest policy amendments and procedures.
 
-## Individuals’ rights
+**Individuals’ rights**
 
 Any individual or organisation may request information about the data held by WAO about them. We will update or delete this data subject to reasonable requests to comply with GDPR. Note that we have a legal requirement to retain some financial records for auditing purposes.
 
-## Subject access requests
+**Subject access requests**
 
 We will respond to all requests for information within the one month compliance period. In order to action the request, please note that the individual or organisation will be requested to prove their identity.
 
-## Lawful basis for processing data
+**Lawful basis for processing data**
 
 -   When an individual or organisation contacts us via email, their email address is stored on our email servers. It will not be added to any database or spreadsheet unless a working contract between us has been agreed.
 -   If an individual or organisation has opted into one of our email lists they have done so in the knowledge that they will receive regular updates via email. They may unsubscribe at any time.
 -   When people/organisations have entered into a working contract with us, their postal and email addresses are saved in Xero, our online bookkeeping software.
 -   When people/organisations have completed a working contract for us, their postal and email addresses and bank details are saved in Xero, our online bookkeeping software.
 
-## Consent
+**Consent**
 
 Any individual or organisation subscribed to our email lists can unsubscribe at any time by clicking the relevant link in one of our communications, or by contacting us via our website. These email addresses are retained as ‘unsubscribed users’ for a one-year period for auditing reasons.
 
 Information held in Xero is stored solely for accounting purposes.
 
-## Children
+**Children**
 
 Individuals and organisations who subscribe to our email lists are over the age of 13. If we find that there are subscribers under this age, we will remove them from the list, explaining why we are doing so.
 
-## Data breaches
+**Data breaches**
 
 We aim to prevent data breaches by using strong passwords with two-factor authentication where available. If any organisations who we use as data processors are compromised we would take steps to follow their advice immediately, and inform the data subjects.
 
-## Data Protection by Design and Data Protection Impact Assessments
+**Data Protection by Design and Data Protection Impact Assessments**
 
 We have familiarised ourselves with the ICO’s code of practice on Privacy Impact Assessments.
 
-## Data Protection Officers
+**Data Protection Officers**
 
 We have appointed a Data Protection Officer (DPO) who can be contacted at: [DPO@weareopen.coop](mailto:DPO@weareopen.coop)
 
-## International Data Transfers
+**International Data Transfers**
 
 If we transfer your personal data outside the UK or EU, we ensure that it is protected in a manner consistent with how your personal data will be protected by us in the UK or EU. This can be done in several ways, for instance:
 
@@ -285,7 +288,7 @@ If we transfer your personal data outside the UK or EU, we ensure that it is pro
 -   The recipient might have signed up to a contract based on “model contractual clauses” approved by the European Commission, obliging them to protect your personal data.
 -   In other circumstances, the law may permit us to otherwise transfer your personal data outside the UK or EU.
 
-## Our commitment to your privacy
+**Our commitment to your privacy**
 
 We’re serious about protecting your personal data. This note explains:
 
@@ -300,20 +303,20 @@ We’re serious about protecting your personal data. This note explains:
 
 If you have any questions or queries about this notice please email us at [DPO@weareopen.coop](mailto:DPO@weareopen.coop)
 
-### How We Are Open Co-operative Ltd (“we”) use your information
+**How We Are Open Co-operative Ltd (“we”) use your information**
 
 Your privacy is important to us. We are committed to safeguarding the privacy of your information.
 
-### Why are we collecting your data?
+**Why are we collecting your data?**
 
 We collect personal data to provide an appropriate level of service to you and to comply with the law regarding data sharing. In legal terms, this is called ‘legitimate interests’. We collected your personal data when you corresponded with us during a sales process or signed up for one of our services. When required, we may also ask you for your consent to process your data. We never share your information with others without your consent.
 
-### The categories of information that we may collect and hold 
+**The categories of information that we may collect and hold **
 
 -   Personal information (such as name, telephone number, address and email address)
 -   Corporate information (such as company name, address, email address, bank details)
 
-### How and when we use your personal data
+**How and when we use your personal data**
 
 We’re committed to using your personal data responsibly and lawfully. Here’s what we do with your personal data:
 
@@ -324,17 +327,17 @@ Your personal data is all stored within the EU or on platforms including G Suite
 
 To help us to maintain the accuracy of the personal data that we hold please let us know if we hold out of date or inaccurate information about you.
 
-### Storing your data
+**Storing your data**
 
 We hold your data for varying lengths of time depending on the type of information in question but in doing so we always comply with Data Protection legislation. We will hold your data for six years from the end of contracted business relationship or the date of last correspondence, whichever is the later.
 
-### Who do we share your information with?
+**Who do we share your information with?**
 
 We will not share your information with third parties without your consent unless the law requires us to do so or as necessary for own legitimate interests or those of other persons and organisations, e.g.
 
 -   For good governance, accounting and managing and auditing our business operations
 
-### Sharing your personal data
+**Sharing your personal data**
 
 There are only a few occasions where we will share your personal data with a third party. They are:
 
@@ -346,7 +349,7 @@ There are only a few occasions where we will share your personal data with a thi
 -   To protect the security or integrity of our business operations.
 -   Payment systems, where it is necessary to process transactions.
 
-### Requesting access to your personal data
+**Requesting access to your personal data**
 
 Under Data Protection legislation, you have the right to request access to information about you that we hold. To make a request for your personal information contact our Data Protection Officer (DPO).
 
@@ -362,16 +365,19 @@ For further information on how your information is used, how we maintain the sec
 
 If you have a concern about the way we are collecting or using your personal data, you should raise your concern with us in the first instance or directly to the Information Commissioner’s Office at [https://ico.org.uk/concerns](https://ico.org.uk/concerns/)
 
-## Contact
+**Contact**
 
 To discuss anything in this privacy notice, please contact our Data Protection Officer: [DPO@weareopen.coop](mailto:DPO@weareopen.coop)
-# Safeguarding adults
+
+#Safeguarding policy
+
+**Safeguarding adults**
 
 As a responsible organisation, we strongly believe that all adults we work with should be safe, and everyone working at We Are Open Co-op should be aware of the importance of safeguarding vulnerable adults.
 
 We Are Open Co-op will not tolerate the abuse of adults in any of its forms and is committed to safeguarding adults with care and support needs from harm.
 
-## Commitments
+**Commitments**
 
 We commit to the following:
 
@@ -388,9 +394,9 @@ If any of our members have an safeguarding concern about any adult, they should:
 -   Work with appropriate authorities to ensure that the issue is dealt with correctly, including the police, Adult Social Services, and family/relatives as appropriate (seek advice from adult social services).
 -   At all stages, We Are Open's members must seek consent from the adult to take action and to report the concern. In situations where the adult may lack capacity to make decisions about their own and other people’s safety and wellbeing, and a decision is made to act against their wishes, this decision and the reasons for it must be recorded.
 
-## Further information
+**Further information**
 
-### Types of Safeguarding Adults Abuse
+_Types of Safeguarding Adults Abuse_
 
 The Care and Support statutory guidance sets out the 10 main types of abuse:
 
@@ -407,7 +413,7 @@ The Care and Support statutory guidance sets out the 10 main types of abuse:
 
 However, members should keep an open mind about what constitutes abuse or neglect as it can take many forms and the circumstances of the individual case should always be considered.
 
-### What are the possible signs of abuse?
+_What are the possible signs of abuse?_
 
 Abuse and neglect can be difficult to spot.  You should be alert to the following possible signs of abuse and neglect:
 
@@ -425,7 +431,7 @@ Abuse and neglect can be difficult to spot.  You should be alert to the followi
 
 You should ask the person if you are unsure about their well-being as there may be other explanations to the above presentation.
 
-### Who abuses and neglects adults?
+_Who abuses and neglects adults?_
 
 Abuse can happen anywhere, even in somebody’s own home. Most often abuse takes place by others who are in a position of trust and power. It can take place whether an adult lives alone or with others.  Anyone can carry out abuse or neglect, including:
 
@@ -439,7 +445,7 @@ Abuse can happen anywhere, even in somebody’s own home. Most often abuse takes
 -   paid staff or professionals; and
 -   volunteers and strangers
 
-### E-safety and Use of Digital Devices
+**E-safety and Use of Digital Devices**
 
 Our aim is to:
 
