@@ -1,6 +1,4 @@
-![go_together.png](/go_together.png)
-
-# Collaborating with us
+![go_together.png](https://github.com/weareopen/AllTheThings/blob/master/assets/images/go_together.png)
 
 We would love to grow the co-op by working with more collaborators. The benefit for us includes everything from accessing new clients to learning new skills and discovering different ways of working. We also offer a variety of benefits for our collaborators:
 
@@ -20,7 +18,6 @@ We are an organised organisation full of adult people, so we have insurance and 
 
 ### Invoicing
 As an organised organisation, we have infrastructure for invoicing, taxes, etc. We have a very cool spreadsheet for managing complex projects, and we're great at keeping track of budgets and payments and things. That's not to say it's our favourite part of the job, but we are adults about this.
-
 
 # The practicalities
 We would hope that the benefits of working with WAO are manifold and obvious, but for the avoidance of doubt, it’s all about solidarity and building a world of cooperation, rather than one of competition. So how does this work? 
