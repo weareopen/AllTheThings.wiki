@@ -2,33 +2,32 @@ A co-op is made up of people. The We Are Open Co-op is made up of people who car
 
 We have talked a lot about the kinds of members we want to have and have established this short list.
 
-# Collective Work
+#Join the co-op
+**Collective Work**
 
 When we work together, we make each other look good. We can take on more ambitious projects, in addition to our solo adventures. Our strengths and weaknesses might overlap, but each of us brings our uniqueness to the team. We become a hydra of awesome. Together we’re stronger!
 
-## Golden Principle #1:
+**Golden Principle #1:**
 
 When we work on a project using the skills and talents of other Co-op members, we do that business as the Co-op.
 Work together (hand grasping a pen)
 
 ![collective work](https://github.com/weareopen/AllTheThings/blob/master/assets/images/work-together-500w.png)
 
-Amplify your voice (speaker with 'WAO' on grille)
-
 ![amplify your voice](https://github.com/weareopen/AllTheThings/blob/master/assets/images/amplify-your-voice-500w.png)
 
-# Amplified voices
+**Amplified voices**
 
 We all have our own networks. As a member, your voice is amplified through We Are Open’s combined network. And the co-op’s voice is amplified through yours. Win, win!
 ## Golden Principle #2:
 
 We spread the good news by adding the co-op’s logo to our email footers, social profiles and business cards.
 
-# Powerful community
+**Powerful community**
 ![be part of a community](https://github.com/weareopen/AllTheThings/blob/master/assets/images/be-part-of-a-community-500w.png)
 
 We know the ups and downs of client projects. We help each other. This is actually the best bit of the whole deal. Being part of a co-op means that you always have people on your side.
-## Golden Principle #3:
+**Golden Principle #3:**
   We meet together (virtually) at the start of every week and keep each other accountable to what we’ve got going on.
 
 # What we look for in members
@@ -57,7 +56,7 @@ Additionally, we've talked about how freelancers feel. We know the ups and downs
 2. We invite you to one of our monthly Co-op days. You'll get to know the other members and be paid the co-op rate to work with us on co-op business. 
 3. You apply for membership.
 
-# Members are granted/get access to:
+**Members are granted/get access to:**
 
 1. .coop email address
 2. [@WeAreOpenCoop](https://mastodon.social/@WeAreOpenCoop) shared Mastodon account
@@ -85,7 +84,7 @@ To ensure continuity with project work and client contacts, we ask members to ad
 
 We are always looking to widen our network and are open to working with people or organisations as partners.
 
-# What defines a partner?
+**What defines a partner?**
 
 Well in our context, a partner might help us with the following:
 
@@ -95,7 +94,7 @@ Well in our context, a partner might help us with the following:
 
 * **Discovery**: We are always interested in new and exciting projects and seeing where we can add value. We are open to connecting with others to discuss prospective work or to collaborate on bids aligned to our purpose.
 
-# What we look for in partners
+**What we look for in partners**
 
 * **Openness**: We don't need you to have exactly the same vision as us but we do need you to respect the concepts of openness and be willing to work with us in an open way. We like open mindededness and working in an open manner (eg sharing processes and work openly).  
 
@@ -103,7 +102,7 @@ Well in our context, a partner might help us with the following:
 
 * **Excellence**: We want to partner with people who care about delivering great outcomes. How will we know that? Well, we would want to get to know you and see some examples of projects you have worked on and ideally, the story behind how you approached the work and handled it successfully.
 
-# Partnering with us
+**Partnering with us**
 
 1. You reach out to us (or we tap you on the shoulder).
 
