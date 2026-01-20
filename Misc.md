@@ -222,6 +222,8 @@ There are many different types of Fediverse software, which do different things.
 
 If you just want to join an instance running Fediverse software, take a look at [fediverse.to](https://www.fediverse.to/) which lists many, many instances of all types. This page exists due to edits being reversed on a [joinfediverse.wiki page](https://joinfediverse.wiki/How_to_host_your_own_Fediverse_instance%3F) being reverted. 
 
+![table of hosters and fedi software they host](https://github.com/weareopen/AllTheThings/blob/master/assets/images/fedi-host.jpg)
+
 |     |     |     |     |     |     |     |     |     |     |     |     |     |     |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |     | [**Castopod**](https://castopod.org/) | [**Friendica**](https://friendi.ca/) | [**Funkwhale**](https://funkwhale.audio/) | [**GoToSocial**](http://gotosocial.org/) | [**Hometown**](https://github.com/hometown-fork/hometown/wiki) | [**Hubzilla**](https://hubzilla.org/) | [**Mastodon**](https://joinmastodon.org/) | [**Misskey**](https://misskey-hub.net/) | [**Mobilizon**](https://mobilizon.org/en/) | [**PeerTube**](https://joinpeertube.org/) | [**Pixelfed**](https://pixelfed.org/) | [**Pleroma**](https://pleroma.social/) | [**WriteFreely**](https://writefreely.org/) |
@@ -236,7 +238,7 @@ If you just want to join an instance running Fediverse software, take a look at 
 | [**Kualo**](https://www.kualo.com/webhosting/hubzilla-hosting) |     |     |     |     |     |     |     |     |     |     |     |     |     |
 | [**Mastohost**](https://masto.host/) |     |     |     |     |     |     |     |     |     |     |     |     |     |
 | [**Spacebear**](https://federation.spacebear.ee/) |     |     |     |     |     |     |     |     |     |     |     |     |     |
-| [**Weingärtner-it**](https://weingaertner-it.de/) |  X  |     |     |     |     |     |     |     |     |     |     |     |     |
+| [**Weingärtner-it**](https://weingaertner-it.de/) |   |     |     |     |     |     |     |     |     |     |     |     |     |
 | [**WriteFreely Host**](https://writefreely.host/) |     |     |     |     |     |     |     |     |     |     |     |     |     |
 
 \*Fediverse Express automatically sets up Misskey and allows for easier updating. However, if something goes wrong, you're on your own. You also have to trust the pseudo-anonymous person behind the site. Included here as it's currently the only option for easily deploying Misskey.
