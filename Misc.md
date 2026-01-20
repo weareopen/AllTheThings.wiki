@@ -1,4 +1,4 @@
-#So, er, what even is a co-op?
+# So, er, what even is a co-op?
 
 ![](https://lh3.googleusercontent.com/UlYk9kiEiTkCHjpVooMPTEr5XvCHlcPd8d8-8NNWfJ4OrYONkq4-zyhX81wC77YlxfOyyQBe7zmsH1QXZPCsytTxBdH2kpmFf3SNlaznWgMc-R6Zfe7mMGvh2ik6zCAOd3splhQ0V4TFFYp18ZMaoFo)
 
@@ -192,13 +192,13 @@ In addition, cooperatives are more likely to keep trading than other forms of bu
 
 # WTF IS A ‘THINKATHON’?
 
-![Start with an idea, ask it some questions, look at it from different angles](/start-with-an-idea-2048x861.png)
+![Start with an idea, ask it some questions, look at it from different angles](https://github.com/weareopen/AllTheThings/blob/master/assets/images/start-with-an-idea.png)
 
 Stand in another person’s shoes and see how an idea looks from there. You’ll be surprised at the clarity that this can produce. The outcomes of a Thinkathon relate to the breadth of experience in the room – and the ability to think openly. We work towards finding solutions. We help you think sideways about what you are trying to do – or even why you need to do it.
 
 **The Process**
 
-![30 min call, agenda, gather the thinkers, capture outputs, suggest next steps](/think-a-thon_process.png)
+![30 min call, agenda, gather the thinkers, capture outputs, suggest next steps](https://github.com/weareopen/AllTheThings/blob/master/assets/images/think-a-thon_process.png)
 
 We’ll arrange a 30 minute call to discuss how a Thinkathon can jump start your project, program or product. Once you’ve decided that it’s for you, we’ll get to work putting together a personalized agenda. Meanwhile, you invite the thinkers from your organization who should be in the room. The group will define problems and areas of focus. We will ask hard questions, capturing the outputs both visually and in text form.
 
