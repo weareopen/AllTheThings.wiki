@@ -29,7 +29,7 @@ Some examples of the kinds of things we might decide using this process:
 
 This image by [Stowe Boyd](https://workfutures.substack.com/p/consent-consensus), based on the work of [Richard D. Bartlett](https://twitter.com/RichDecibels/status/1232988195656257536?s=20), helps explain how consent-based decision making works:
 
-![Tolerance vs preference](/preference-tolerance.png)
+![Tolerance vs preference](https://github.com/weareopen/AllTheThings/blob/master/assets/images/preference-tolerance.png)
 
 There's plenty of nuance to it, and it's the kind of thing that requires practice, but in general:
 
