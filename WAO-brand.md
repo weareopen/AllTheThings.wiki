@@ -1,10 +1,9 @@
-# WAO brand
-**Typography**
+# Typography
 Online
     -   Headers: Roboto Slab, Nunito
     -   Body: Roboto, Nunito
 
-**Colours**
+# Colours
 
 ![color guidelines](https://github.com/weareopen/AllTheThings/blob/master/assets/images/brand-guidelines.png)
 
