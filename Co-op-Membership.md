@@ -19,7 +19,8 @@ Work together (hand grasping a pen)
 **Amplified voices**
 
 We all have our own networks. As a member, your voice is amplified through We Are Open’s combined network. And the co-op’s voice is amplified through yours. Win, win!
-## Golden Principle #2:
+
+**Golden Principle #2:**
 
 We spread the good news by adding the co-op’s logo to our email footers, social profiles and business cards.
 
