@@ -6,7 +6,7 @@ Online
 
 **Colours**
 
-![](/brand-guidelines.png)
+![color guidelines](https://github.com/weareopen/AllTheThings/blob/master/assets/images/brand-guidelines.png)
 
 -   Charcoal: #2F495A / rgba(47, 73, 90, 1)
 -   Mountain Meadow: #00C399 / rgba(0, 195, 153, 1)
@@ -18,32 +18,32 @@ Online
 
 **Main logos**
 
-![](/wao_logo_main-transparent-bg.png)
+![main We Are Open logo](https://github.com/weareopen/AllTheThings/blob/master/assets/images/wao_logo_main-transparent-bg.png)
 
-![](/wao_learn_with_waotr_1500.png)
+![WAO learn with logo](https://github.com/weareopen/AllTheThings/blob/master/assets/images/wao_learn_with_waotr_1500.png)
 
-![](/wao_square_cutout_colour.png)
+![WAO icon logo](https://github.com/weareopen/AllTheThings/blob/master/assets/images/wao_square_cutout_colour.png)
 
 **Alternatives**
 
-![](/wao_logo_greentr_1500.png)
+![logo in green](https://github.com/weareopen/AllTheThings/blob/master/assets/images/wao_logo_greentr_1500.png)
 
-![](/wao_logo_dark_bluetr_1500.png)
+![logo in dark blue](https://github.com/weareopen/AllTheThings/blob/master/assets/images/wao_logo_dark_bluetr_1500.png)
 
-![](/wao_logo_yellowtr_1500.png)
+![logo in yello](https://github.com/weareopen/AllTheThings/blob/master/assets/images/wao_logo_yellowtr_1500.png)
 
-![](/wao_logo_light_bluetr_1500.png)
+![logo in light blue](https://github.com/weareopen/AllTheThings/blob/master/assets/images/wao_logo_light_bluetr_1500.png)
 
-![](/wao_logo_raspberrytr_1500.png)
+![logo in raspberry](https://github.com/weareopen/AllTheThings/blob/master/assets/images/wao_logo_raspberrytr_1500.png)
 
-![](/wao_logo_blacktr_1500.png)
+![logo in black](https://github.com/weareopen/AllTheThings/blob/master/assets/images/wao_logo_blacktr_1500.png)
 
-![](/wao_logo_whitetr_1500.png)
+![logo in whie](https://github.com/weareopen/AllTheThings/blob/master/assets/images/wao_logo_whitetr_1500.png)
 
-![](/wao_square_cutout_green_tr_500_(1).png)
+![](https://github.com/weareopen/AllTheThings/blob/master/assets/images/wao_square_cutout_green_tr_500_(1).png)
 
-![](/wao_square_cutout_dk_blue_tr_500.png)
+![](https://github.com/weareopen/AllTheThings/blob/master/assets/images/wao_square_cutout_dk_blue_tr_500.png)
 
-![](/wao_square_cutout_blue_tr_500.png)
+![](https://github.com/weareopen/AllTheThings/blob/master/assets/images/wao_square_cutout_blue_tr_500.png)
 
-![](/wao_square_cutout_rasp_tr_500.png)
+![](https://github.com/weareopen/AllTheThings/blob/master/assets/images/wao_square_cutout_rasp_tr_500.png)
