@@ -236,7 +236,7 @@ If you just want to join an instance running Fediverse software, take a look at 
 | [**Kualo**](https://www.kualo.com/webhosting/hubzilla-hosting) |     |     |     |     |     |     |     |     |     |     |     |     |     |
 | [**Mastohost**](https://masto.host/) |     |     |     |     |     |     |     |     |     |     |     |     |     |
 | [**Spacebear**](https://federation.spacebear.ee/) |     |     |     |     |     |     |     |     |     |     |     |     |     |
-| [**Weingärtner-it**](https://weingaertner-it.de/) |     |     |     |     |     |     |     |     |     |     |     |     |     |
+| [**Weingärtner-it**](https://weingaertner-it.de/) |  X  |     |     |     |     |     |     |     |     |     |     |     |     |
 | [**WriteFreely Host**](https://writefreely.host/) |     |     |     |     |     |     |     |     |     |     |     |     |     |
 
 \*Fediverse Express automatically sets up Misskey and allows for easier updating. However, if something goes wrong, you're on your own. You also have to trust the pseudo-anonymous person behind the site. Included here as it's currently the only option for easily deploying Misskey.
