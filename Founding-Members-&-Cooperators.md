@@ -1,45 +1,42 @@
-# Founding Members
 In alphabetical order by surname:
 
-* [Doug Belshaw](http://dougbelshaw.com)
-    * Company: [Dynamic Skillset](http://dynamicskillset.com)
-    * Mastodon: [@dajb](https://social.coop/@dajb)
-* [John Bevan](http://www.bevangelist.uk)
-    * Site: [https://www.linkedin.com/in/bevangelist](https://www.linkedin.com/in/bevangelist)
-    * Mastodon: [@bevangelist](https://social.coop/@bevangelist)
-* [Laura Hilliger](http://laurahilliger.com)
-    * Site: [laurahilliger.com](http://www.laurahilliger.com)
-    * Mastodon: [@epilepticrabbit](https://social.coop/@epilepticrabbit)
-* [Bryan Mathers](http://bryanmmathers.com)
-    * Company: [Visual Thinkery](http://visualthinkery.com)
-    * Mastodon: [@BryanMMathers](https://social.coop/deck/@bryanmmathers@mastodon.ie)
+## Doug Belshaw
 
-# Cooperators
-Along with collaborating with sister co-ops are part of the CoTech and workers.coop networks, we cooperate with a number of individuals on specific projects.
+**Open Thinkerer. Tech sherpa. Writer. Open advocate.**
 
-**Anne Hilliger**
-Cooperator. Media Educator. Learning design nerd.
+![Doug Belshaw](https://github.com/weareopen/AllTheThings/blob/master/assets/members/doug-2024-updated.jpeg)
 
-**Anne Hilliger** is a media educator and learning design aficionado. The projects she is working on are at the intersection of social learning and technology. She likes to rethink how we teach and learn and is eagerly creating new learning paths and educational materials. Anne has a certification in media design and is passionate about feminist research and gender studies.
+**Doug Belshaw** is a specialist in digital literacies and new forms of accreditation such as Open Badges and Verifiable Credentials. He likes to help people become more productive in their use of technology. He’s a doctor, but not the type that can help you with an emergency tracheotomy!
 
-If she is AFK you can find her either on her gravel bike somewhere in the forest or at her favourite arthouse cinema.
+Doug helps people and organisations become more intentional in their uses of technology. He’s a seasoned keynote speaker and workshop leader, using his conversational and collaborative style to help people understand complex issues.
 
-[Check out her website](https://anne-hilliger.de/)
+-   [Website](https://dougbelshaw.com)
+-   [Fediverse](https://fosstodon.org/@dajbelshaw)
+-   [LinkedIn](https://www.linkedin.com/in/dajbelshaw/)
 
-**Bryan Mathers**
-Genius illustrator. Biz guru. Techie. Is drawing you right now.
+## John Bevan
 
-**Bryan Mathers** creates pictures to explore and engage others in ideas, concepts and messages. He draws everything from avocados to zany figures. His mind can turn words into pictures that inspire more words.
+**Convenor & Connector. Co-op radical. Partnership wizard. Zen in the room.**
 
-Listening is Bryan’s superpower. He knows how to tune into what people are saying, and capture and translate it visually. He works with We Are Open Co-op and coined the term “Thinkathon”, one of our most beloved services.
+![John Bevan](https://github.com/weareopen/AllTheThings/blob/master/assets/members/john.jpg)
 
-[Check out his website](https://visualthinkery.com)
+**John Bevan** connects people for the common good. He’s devised and run open innovation programmes for a host of household names, helping them to break silos both within and between organisations. He describes himself as ‘the human embodiment of a Chinese military shovel’
 
-**Hannah Belshaw**
-UX Designer. User researcher. Cooperator. Expert voice of reason.
+-   [LinkedIn](https://www.linkedin.com/in/bevangelist)
+-   [Twitter](https://twitter.com/bevangelist)
 
-**Hannah Belshaw** was WAO’s Company Secretary for the first five-and-a-bit years of our existence. She also collaborates with us on various projects after a career change from experienced teacher to UX designer.
+## Laura Hilliger
 
-Hannah wanted to work in a role that directly contributes to improving people’s lives, so she fits right in with the rest of We Are Open. We really value the educator’s eye she brings to our work!
+**Strategist & Idea Maker. Creative genius. Tech wizard. Expert facilitator.**
 
-[Check out her website](https://hannahbelshaw.com)
+![Laura Hilliger](https://github.com/weareopen/AllTheThings/blob/master/assets/members/laura.jpg)
+
+**Laura Hilliger** is a creative champion for communities. Her mind baffles us. She builds, writes, sees big pictures. She thinks she’s funny (she is), dislikes juggling and contributes because she knows that collective action is a powerful tool for a better world.
+
+An expert in open source, Laura won the Women in IT 2020 Digital Leader of the Year award. She also re-routed her longtime collaboration with Greenpeace through WAO to power-up her work bringing open principles to the non-profit.
+
+-   [Website](https://laurahilliger.com)
+-   [Fediverse](https://mastodon.social/@epilepticrabbit)
+-   [LinkedIn](https://de.linkedin.com/in/laurahilliger)
+
+Email addresses are (firstname)@weareopen.coop
