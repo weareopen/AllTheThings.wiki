@@ -41,7 +41,9 @@ An expert in open source, Laura won the Women in IT 2020 Digital Leader of the Y
 -   [Fediverse](https://mastodon.social/@epilepticrabbit)
 -   [LinkedIn](https://de.linkedin.com/in/laurahilliger)
 
-## Bryan Mathers
+Email addresses are (firstname)@weareopen.coop
+
+## Bryan Mathers 
 
 #### Genius illustrator. Biz guru. Techie. Is drawing you right now.
 
@@ -52,8 +54,6 @@ An expert in open source, Laura won the Women in IT 2020 Digital Leader of the Y
 Listening is Bryan’s superpower. He knows how to tune into what people are saying, and capture and translate it visually. He works with We Are Open Co-op and coined the term “Thinkathon”, one of our most beloved services.
 
 [Check out his website](https://visualthinkery.com)
-
-Email addresses are (firstname)@weareopen.coop
 
 # Cooperators
 
