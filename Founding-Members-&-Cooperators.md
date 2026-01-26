@@ -75,7 +75,7 @@ If she is AFK you can find her either on her gravel bike somewhere in the forest
 
 #### UX Designer. User researcher. Cooperator. Expert voice of reason.
 
-![](/hannah.png)
+<img src="https://github.com/weareopen/AllTheThings/blob/master/assets/members/hannah.png" width="300"/>
 
 **Hannah Belshaw** was WAO’s Company Secretary for the first five-and-a-bit years of our existence. She also collaborates with us on various projects after a career change from experienced teacher to UX designer.
 
