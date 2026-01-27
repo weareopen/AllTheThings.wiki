@@ -6,15 +6,24 @@ In alphabetical order by surname:
 
 **Open Thinkerer. Tech sherpa. Writer. Open advocate.**
 
+<table>
+<tr>
+<td>
 <img src="https://github.com/weareopen/AllTheThings/blob/master/assets/members/doug-2024-updated.jpeg" alt="Doug Belshaw" width="300"/>
-
-**Doug Belshaw** is a specialist in digital literacies and new forms of accreditation such as Open Badges and Verifiable Credentials. He likes to help people become more productive in their use of technology. He’s a doctor, but not the type that can help you with an emergency tracheotomy!
+</td>
+<td>**Doug Belshaw** is a specialist in digital literacies and new forms of accreditation such as Open Badges and Verifiable Credentials. He likes to help people become more productive in their use of technology. He’s a doctor, but not the type that can help you with an emergency tracheotomy!
 
 Doug helps people and organisations become more intentional in their uses of technology. He’s a seasoned keynote speaker and workshop leader, using his conversational and collaborative style to help people understand complex issues.
 
 -   [Website](https://dougbelshaw.com)
 -   [Fediverse](https://fosstodon.org/@dajbelshaw)
--   [LinkedIn](https://www.linkedin.com/in/dajbelshaw/)
+-   [LinkedIn](https://www.linkedin.com/in/dajbelshaw/)</td>
+</tr>
+</table>
+
+
+
+
 
 ## John Bevan
 
