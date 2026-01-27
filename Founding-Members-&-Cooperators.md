@@ -41,7 +41,9 @@ An expert in open source, Laura won the Women in IT 2020 Digital Leader of the Y
 -   [Fediverse](https://mastodon.social/@epilepticrabbit)
 -   [LinkedIn](https://de.linkedin.com/in/laurahilliger)
 
-Email addresses are (firstname)@weareopen.coop
+# Cooperators
+
+Along with collaborating with sister co-ops are part of the CoTech and workers.coop networks, we cooperate with a number of individuals on specific projects.
 
 ## Bryan Mathers 
 
@@ -49,15 +51,11 @@ Email addresses are (firstname)@weareopen.coop
 
 <img src="https://github.com/weareopen/AllTheThings/blob/master/assets/members/bryan.jpeg" width="300"/>
 
-**Bryan Mathers** creates pictures to explore and engage others in ideas, concepts and messages. He draws everything from avocados to zany figures. His mind can turn words into pictures that inspire more words.
+**Bryan Mathers**, also a founding member and now cooperator, creates pictures to explore and engage others in ideas, concepts and messages. He draws everything from avocados to zany figures. His mind can turn words into pictures that inspire more words.
 
 Listening is Bryan’s superpower. He knows how to tune into what people are saying, and capture and translate it visually. He works with We Are Open Co-op and coined the term “Thinkathon”, one of our most beloved services.
 
 [Check out his website](https://visualthinkery.com)
-
-# Cooperators
-
-Along with collaborating with sister co-ops are part of the CoTech and workers.coop networks, we cooperate with a number of individuals on specific projects.
 
 ## Anne Hilliger
 
