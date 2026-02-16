@@ -36,7 +36,7 @@ We know the ups and downs of client projects. We help each other. This is actual
 
 * **Integrity (Emotional Maturity)**: We don't have a questionnaire for this. We work with people we know, which means that if you don't know any of us, you'll need to get to know us. How? Well, join our Slack channel, read our stuff, write us, reach out. We are all over the web. Don't be afraid.
 
-* **Commitment**: We want people who care about the co-op, and make time for it. Everyone has more or less time for things, [We understand](https://blog.weareopen.coop/a-collection-of-voices-1c13f94c5825). However, we have a few things we look at as a show of commitment:
+* **Commitment**: We want people who care about the co-op, and make time for it. Everyone has more or less time for things, [We understand](https://web.archive.org/web/20251205045952/https://blog.weareopen.coop/a-collection-of-voices/). However, we have a few things we look at as a show of commitment:
      * Weekly Meetings: We meet for an hour every week to talk about work we have on.
      * Monthly half days: Paid half days specifically for co-op business.
      * A Year of Involvement
@@ -53,7 +53,7 @@ Additionally, we've talked about how freelancers feel. We know the ups and downs
 
 
 # Becoming a Member
-1. You've already [co-operated](https://wiki.weareopen.coop/e/en/guidelines/collaboration) with us.
+1. You've already [co-operated](https://github.com/weareopen/AllTheThings/wiki/Collaborating-with-us) with us.
 2. We invite you to one of our monthly Co-op days. You'll get to know the other members and be paid the co-op rate to work with us on co-op business. 
 3. You apply for membership.
 
