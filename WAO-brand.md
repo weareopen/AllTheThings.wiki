@@ -1,7 +1,10 @@
 # Typography
-Online
-    -   Headers: Roboto Slab, Nunito
-    -   Body: Roboto, Nunito
+* Offline (e.g. Google Docs :D)
+> * Headers: Roboto Slab
+> * Body: Calibri
+* Online
+> * Headers: Roboto Slab
+> * Body: Roboto
 
 # Colours
 
