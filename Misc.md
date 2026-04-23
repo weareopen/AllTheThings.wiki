@@ -214,7 +214,7 @@ We think out loud. We will package up what was captured during the day into acti
 
 We’ve run similar participatory events for Greenpeace, Mozilla, Telefonica, Creative Commons, NCS, City & Guilds, Jisc and more. We’re practiced creative facilitators, educators, technologists and, most importantly, open advocates.
 
-[**Sound good? Schedule a call**](https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ2vldgKNlmuY9_bRgGcu5oOtzYBbhYNi2CvWEilKfCkWoF076JyVtTt5_yivHxPgIW2-xx08ycm)
+[**Sound good? Schedule a call**](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
 
 # Fediverse Managed Hosting
 
